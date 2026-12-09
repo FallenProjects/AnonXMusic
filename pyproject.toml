@@ -13,7 +13,7 @@ dependencies = [
     "pillow~=12.3.0",
     "psutil~=7.2.2",
     "py-tgcalls~=3.0.0",
-    "py-yt-search~=0.8.2",
+    "py-yt-search~=0.8.5",
     "pymongo~=4.19.0",
     "python-dotenv~=1.2.4",
     "uvloop~=0.23.0 ; sys_platform != 'win32'",
